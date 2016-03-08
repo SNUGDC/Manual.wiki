@@ -11,4 +11,5 @@ Welcome to the Manual wiki!
 ## 작성된 항목 리스트
 
 [[2016 홍보 매뉴얼]]
+
 [[2016 동소제]]
